@@ -12,7 +12,6 @@ POSSIBLE MODEL:
 * Can be used to track recruitment, list emails + email templates (invitations)
 
 **Opportunity**
-
 * paid attendees, comp'ed attendees and / or sponsorships
 * Group registration = campaign attendees related to the same opportunity
 
@@ -20,18 +19,16 @@ POSSIBLE MODEL:
 * vendors) - separate, this solution is not ideal
 * Venue
 
-
 **Campaign Tasks** 
 * Tasks / Coordination as tasks on the campaign, due dates, owners. However we can not template-ize this
 
-Campaign Chatter: Use chatter with topics on Post-event debriefs, creation of best practices
+**Campaign Chatter**
+* Use chatter with topics on Post-event debriefs, creation of best practices
 
-Campaign Cases: Possible for tracking vendors (relationship between the campaign and vendor recording both good and bad).
+**Campaign Cases**
+* Possible for tracking vendors (relationship between the campaign and vendor recording both good and bad).
 
-Problems with this model:
-
-=Timelines will not be easily templated in this model (explore solutions)
-
-=Table seating does not work in this model
-
-=Public calendars will not work in this model (may need communities)
+**Problems with this model**
+* Timelines will not be easily templated in this model (explore solutions)
+* Table seating does not work in this model
+* Public calendars will not work in this model (may need communities)
