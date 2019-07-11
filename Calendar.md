@@ -1,4 +1,5 @@
 **CONCEPT**
+
 We want for a public facing searchable calendar (by topic, date, location) that is automatically populated via our internal system and listed. Public could search, register, visit landing page from this calendar. Look & feel could be a list or an actual calendar.
 
 **IDEAS**
