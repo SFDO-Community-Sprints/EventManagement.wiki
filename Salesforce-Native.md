@@ -7,7 +7,7 @@ POSSIBLE MODEL:
 
 **Campaign Members**
 
-* attendee, volunteer, sponsor - add a field or record type to differentiate 
+* attendee, volunteer, sponsor, speaker - add a field or record type to differentiate 
 
 * Can be used to track recruitment, list emails + email templates (invitations)
 
@@ -33,3 +33,4 @@ POSSIBLE MODEL:
 * Table seating does not work in this model
 * Public calendars will not work in this model (may need communities)
 * No registration page
+* Attach speakers to sessions
