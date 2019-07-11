@@ -2,7 +2,7 @@
 
 We would like a public facing calendar that is automatically populated via our internal system and that is searchable by topic, date, location. Page guests could search, register, visit event landing page from this calendar. The group consensus is that a custom code template should be created.
 
- **THIS IS A NEW PROJECT.**
+ **THIS IS A NEW PROJECT**
 * Minimal product solution: Public facing, displaying campaigns that meet certain criteria and can link to a registration page. 
 
 **IDEAS**
