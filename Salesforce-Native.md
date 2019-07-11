@@ -2,12 +2,14 @@ POSSIBLE MODEL:
 
 ![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/SalesforceNativeWhiteboard.jpg?raw=true)
 
-Campaign Event (can be used for reporting)
+**Campaign Event** 
+* Can be used for reporting
 
-Campaign Members (attendee, volunteer, sponsor - add a field or record type to differentiate). 
-Can be used to track recruitment, list emails + email templates (invitations).
+**Campaign Members **
+*attendee, volunteer, sponsor - add a field or record type to differentiate 
+*Can be used to track recruitment, list emails + email templates (invitations)
 
-Opportunity (paid attendees, comp'ed attendees and / or sponsorships)
+**Opportunity **(paid attendees, comp'ed attendees and / or sponsorships)
 
 Accounts (vendors) - separate, this solution is not ideal
 
