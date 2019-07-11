@@ -22,6 +22,7 @@ Campaign Chatter: Use chatter with topics on Post-event debriefs, creation of be
 Campaign Cases: Possible for tracking vendors (relationship between the campaign and vendor recording both good and bad).
 
 Problems with this model:
-Timelines will not be easily templated in this model (explore solutions)
-Table seating does not work in this model
-Public calendars will not work in this model (may need communities)
+
+=Timelines will not be easily templated in this model (explore solutions)
+=Table seating does not work in this model
+=Public calendars will not work in this model (may need communities)
