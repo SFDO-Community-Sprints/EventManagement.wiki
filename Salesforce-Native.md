@@ -1,6 +1,6 @@
 POSSIBLE MODEL:
 
-![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/SalesforceNativeWhiteboard.jpg?raw=true)
+![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/sfNativeWhiteboard.jpg?)
 
 **Campaign Event**
 * Can be used for reporting
