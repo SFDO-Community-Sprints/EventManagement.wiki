@@ -6,12 +6,17 @@ POSSIBLE MODEL:
 * Can be used for reporting
 
 **Campaign Members **
-*attendee, volunteer, sponsor - add a field or record type to differentiate 
-*Can be used to track recruitment, list emails + email templates (invitations)
 
-**Opportunity **(paid attendees, comp'ed attendees and / or sponsorships)
+* attendee, volunteer, sponsor - add a field or record type to differentiate 
 
-Accounts (vendors) - separate, this solution is not ideal
+* Can be used to track recruitment, list emails + email templates (invitations)
+
+**Opportunity **
+
+* paid attendees, comp'ed attendees and / or sponsorships)
+
+**Accounts **
+* vendors) - separate, this solution is not ideal
 
 Account = venue 
 
