@@ -15,7 +15,7 @@ We would like a public facing calendar that is automatically populated via our i
 **OPTIONAL IDEAS**
 
 * WON'T WORK: Communities with Event (Activities) - may not be able to associate with event campaign - list only
-
+* Is it possible to download events into a calendar (like g-calendar) to then display on the web?
 
 **NEEDS**
 * Custom code should be created to create a code that can become a template.
