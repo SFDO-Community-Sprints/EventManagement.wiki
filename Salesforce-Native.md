@@ -1,7 +1,6 @@
 POSSIBLE MODEL:
 
-Inline-style: 
-![alt text](Images/SalesforceNativeWhiteboard.jpg "Salesforce Native Objects Whiteboard")
+![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/SalesforceNativeWhiteboard.jpg?raw=true)
 
 Campaign Event (can be used for reporting)
 
