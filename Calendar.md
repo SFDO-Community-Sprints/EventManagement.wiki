@@ -1,11 +1,14 @@
+**CONCEPT**
+We want for a public facing searchable calendar (by topic, date, location) that is automatically populated via our internal system and listed. Public could search, register, visit landing page from this calendar. Look & feel could be a list or an actual calendar.
+
 **IDEAS**
 * Volunteers for Salesforce (hacked)
 * App - Calendar Anything
 * Communities with Event (Activities) - may not be able to associate with event campaign - list only
-
+* Custom code 
 
 **OPTIONAL IDEAS**
-
+* WON'T WORK: Communities with Event (Activities) - may not be able to associate with event campaign - list only
 
 
 **NEEDS**
