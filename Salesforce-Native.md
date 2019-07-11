@@ -29,7 +29,7 @@ POSSIBLE MODEL:
 * Possible for tracking vendors (relationship between the campaign and vendor recording both good and bad).
 
 **Problems with this model**
-* Timelines will not be easily templated in this model (explore solutions)
+* Timelines will not be easily templated in this model (explore solutions) - You could use process builder a number of tasks with dates and assignments and status (hard code), or you could create a flow that helps you create / define task list.
 * Table seating does not work in this model
 * Public calendars will not work in this model (may need communities)
 * No registration page
