@@ -15,7 +15,7 @@ We want for a public facing searchable calendar (by topic, date, location) that 
 
 
 **NEEDS**
-
+* Custom code should be created to create a code that can become a template.
 
 
 
