@@ -4,6 +4,6 @@
 * Form Builder app (Pardot, FormAssembly, FormStack)
 * External event app and upload (e.g., eventbrite)
 * VF pages or communities (lightning components)
-* Web to lead form for our campaign, creates a lead (recording name, email, company, campaign id), goes to process builder / flow
+* Could be a lot of work but if you want to stay native ---> Web to lead form for our campaign, creates a lead (recording name, email, company, campaign id), goes to process builder / flow
 
 
