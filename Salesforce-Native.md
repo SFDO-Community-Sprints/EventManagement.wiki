@@ -18,12 +18,11 @@ POSSIBLE MODEL:
 
 **Accounts**
 * vendors) - separate, this solution is not ideal
+* Venue
 
-Account = venue 
 
-Group Registrations: Will not work in this model
-
-Campaign Tasks: Tasks / Coordnation as tasks on the campaign, due dates, owners. However we can not templatize this
+**Campaign Tasks** 
+* Tasks / Coordination as tasks on the campaign, due dates, owners. However we can not template-ize this
 
 Campaign Chatter: Use chatter with topics on Post-event debriefs, creation of best practices
 
