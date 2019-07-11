@@ -16,7 +16,7 @@ POSSIBLE MODEL:
 * Group registration = campaign attendees related to the same opportunity
 
 **Accounts**
-* vendors) - separate, this solution is not ideal
+* vendors - separate, this solution is not ideal
 * Venue
 
 **Campaign Tasks** 
