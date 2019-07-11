@@ -10,4 +10,6 @@
 **OPTIONAL IDEAS**
 * Web to Lead Form: Could be a lot of work but if you want to stay native create a web to lead form for our campaign, creates a lead (recording name, email, company, campaign id), goes to process builder / flow
 
-
+**NEEDS**
+* Session registrations
+* Table Seating
