@@ -13,9 +13,10 @@ POSSIBLE MODEL:
 
 **Opportunity**
 
-* paid attendees, comp'ed attendees and / or sponsorships)
+* paid attendees, comp'ed attendees and / or sponsorships
+* Group registration = campaign attendees related to the same opportunity
 
-**Accounts **
+**Accounts**
 * vendors) - separate, this solution is not ideal
 
 Account = venue 
