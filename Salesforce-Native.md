@@ -34,3 +34,5 @@ POSSIBLE MODEL:
 * Public calendars will not work in this model (may need communities)
 * No registration page
 * Attach speakers to sessions
+* You cannot use record type to differentiate campaign members as you can have only one Campaign member record type per campaign
+
