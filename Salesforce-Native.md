@@ -10,23 +10,23 @@ We recommend the use of a new record type called "Event" to differentiate from o
 * Page Layout
 We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
-Event Date - Start Date/End Date
-Description - Public facing title (if using Event Management package)
-Budgeted Cost in Campaign - Budget for event
-Num Contact in Campaign - rollup of Campaign Members - number of people registered
+Start Date - Event Start Date
+End Date - Event End Date
+Description - Public facing title (if using Event Management unmanaged package)
+Budgeted Cost in Campaign - Budget for event 
+Num Contact in Campaign - number of campaign members related to the event 
 Expected Revenue - financial goal for the event
 * Custom Fields
 Venue - lookup to Account
-Venue Address - formula field - create sample formula
+Venue Address - formula field - Venue__r.BillingAddress
 Venue Information - large text field
 Venue Contact - lookup to Contact
-Contact Email - formula field - create sample formula
-Contact Phone - formula field - create sample formula
+Contact Email - formula field - Venue_Contact__r.phone
+Contact Phone - formula field - Venue_Contact__r.email
 Event Start Time - time field
 Event End Time - time field
 Max Attendees - number field
 "Yes/No On Website" - checkbox - need actual name of this field
-Attendees Remaining - formula field - create sample formula
 Expected Attendees - attendee goal for the event.
 
 *Nice to Haves
