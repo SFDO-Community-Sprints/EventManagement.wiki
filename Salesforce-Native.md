@@ -36,3 +36,13 @@ POSSIBLE MODEL:
 * Attach speakers to sessions
 * You cannot use record type to differentiate campaign members as you can have only one Campaign member record type per campaign
 
+Still Need to Solve For:
+* Flesh out "simple" event management design (where should we go custom)
+* Document regisration options
+* Calendar Code (may be donated via another Sprinter and need to be changed slightly)
+* Templated Timelines
+* Table Seating
+* Speakers
+* Multi-Session events (assigning speakers, registrants?)
+* Auctions
+* Agenda - plus possible event App?
