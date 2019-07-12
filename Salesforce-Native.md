@@ -5,17 +5,29 @@ POSSIBLE MODEL:
 **Campaign Event**
 * Record Type
 We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
+* Page Layout
+We recommend a custom Event page layout to support additional fields specific to events
+* Standard Fields
+Start Date/End Date - Day/s of your event
+
 * Venue Address
 * Event Dates
-* Decription
+* Description
 * Time
 * How many people can attend
 * Price of ticket
 * Sponsorship options
 * Venue Contact with email and phone
 * Directions
-* Tracking codes for shipped packages
-* Can be used for reporting
+* Yes/No to display on website
+* Event prospectus
+* Attendee goal
+* Money goals
+
+*Nice to Haves
+Tracking codes for shipped packages
+
+
 **Campaign Members**
 
 * attendee, volunteer, sponsor, speaker - add a field or record type to differentiate 
