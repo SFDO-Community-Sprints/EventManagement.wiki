@@ -46,15 +46,30 @@ Represents the people participating in this event.
      * Media Release - checkbox
      * Event Payment - lookup to Opportunity
      * Registrant - formula field - shows Primary Contact from Opportunity so we can easily tell if someone else registered this individual - Event_Payment__r.npsp__Primary_Contact__c
+     * Number of Guests - number field - track additional attendees who are unnamed.
 
 **Opportunity**
-Represents Payments related to the event such as registrations and sponsorships
+Represents Payments related to the event such as registrations and sponsorship
 * Record Type
      * We recommend the use of two new record types to differentiate from other kinds of Opportunities
           * Registration
           * Sponsorship
-* paid attendees, comp'ed attendees and / or sponsorships
-* Group registration = campaign attendees related to the same opportunity
+* Page Layout
+     * We recommend a custom Registration and Sponsorship page layouts to support additional fields specific to these record types.
+* Standard Fields
+     * Opportunity Name - name of opportunity
+     * Amount - cost of ticket or sponsorship
+     * Close Date - date of payment
+     * Stage - suggestions only. Customize as you see fit in Setup --> Sales --> Sales Processes
+          * Registration - Received (or whatever closed won stage you commonly use)
+          * Sponsorship - Prospecting, Qualified, Soliciting, Received, Closed Lost (or the Major Gift Sales Process if you are using NPSP)
+     * Primary Campaign Source - lookup to Event Campaign
+* Custom Fields - Registration
+     * Benefit Value - value of goods and services received for purchase of ticket
+     * Tax Deductible Amount - Amount minus Benefit Value. Amount that donor can claim tax deduction for. 
+* Custom Fields - Sponsorship
+     * 
+
 
 **List Emails**
 * Can be used to track recruitment, list emails + email templates (invitations)
