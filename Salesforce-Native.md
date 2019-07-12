@@ -8,7 +8,7 @@ This is a suggested place to start for simple event management. This is not an e
 * Record Type
 We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
 * Page Layout
-We recommend a custom Event page layout to support additional fields specific to events
+     * We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
 Start Date - Event Start Date
 End Date - Event End Date
