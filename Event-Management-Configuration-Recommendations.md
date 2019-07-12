@@ -48,6 +48,11 @@ Represents the people participating in this event.
      * Registrant - formula field - shows Primary Contact from Opportunity so we can easily tell if someone else registered this individual - Event_Payment__r.npsp__Primary_Contact__c
      * Number of Guests - number field - track additional attendees who are unnamed.
 
+**Accounts**
+Accounts are used to represent organizations that are related to the event such as Vendors, Venues, and Sponsors
+* vendors - separate, this solution is not ideal
+* Venue
+
 **Opportunity**
 Represents Payments related to the event such as registrations and sponsorship
 * Record Type
@@ -58,6 +63,8 @@ Represents Payments related to the event such as registrations and sponsorship
      * We recommend a custom Registration and Sponsorship page layouts to support additional fields specific to these record types.
 * Standard Fields
      * Opportunity Name - name of opportunity
+     * Account - purchaser of ticket or sponsorship
+          * May also include Primary Contact if using NPSP
      * Amount - cost of ticket or sponsorship
      * Close Date - date of payment
      * Stage - suggestions only. Customize as you see fit in Setup --> Sales --> Sales Processes
@@ -68,7 +75,7 @@ Represents Payments related to the event such as registrations and sponsorship
      * Benefit Value - value of goods and services received for purchase of ticket
      * Tax Deductible Amount - Amount minus Benefit Value. Amount that donor can claim tax deduction for. 
 * Custom Fields - Sponsorship
-     * 
+     * See Wiki page Sponsorship Deliverables for suggestions on how to manage these.
 
 
 **List Emails**
@@ -76,9 +83,7 @@ Represents Payments related to the event such as registrations and sponsorship
 
 
 
-**Accounts**
-* vendors - separate, this solution is not ideal
-* Venue
+
 
 **Campaign Tasks** 
 * Tasks / Coordination as tasks on the campaign, due dates, owners. However we can not template-ize this
