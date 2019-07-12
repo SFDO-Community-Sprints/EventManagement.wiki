@@ -49,7 +49,7 @@ Represents the people participating in this event.
      * Number of Guests - number field - track additional attendees who are unnamed.
 
 **Accounts**
-Accounts are used to represent organizations that are related to the event such as Vendors, Venues, and Sponsors. No additional configuration is required.
+Represents organizations that are related to the event such as Vendors, Venues, and Sponsors. No additional configuration is required.
 * Vendors 
 * Venues
 * Sponsors
