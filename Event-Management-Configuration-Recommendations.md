@@ -49,9 +49,11 @@ Represents the people participating in this event.
      * Number of Guests - number field - track additional attendees who are unnamed.
 
 **Accounts**
-Accounts are used to represent organizations that are related to the event such as Vendors, Venues, and Sponsors
-* vendors - separate, this solution is not ideal
-* Venue
+Accounts are used to represent organizations that are related to the event such as Vendors, Venues, and Sponsors. No additional configuration is required.
+* Vendors 
+* Venues
+* Sponsors
+* Households - if using NPSP
 
 **Opportunity**
 Represents Payments related to the event such as registrations and sponsorship
@@ -77,6 +79,19 @@ Represents Payments related to the event such as registrations and sponsorship
 * Custom Fields - Sponsorship
      * See Wiki page Sponsorship Deliverables for suggestions on how to manage these.
 
+**Vendors**
+Represents organizations that are providing goods or services (usually paid) for the event such as catering, decorations, entertainment, etc.
+* Custom Object
+     * Event Vendor
+          * Allow Reports
+          * Allow Activities
+          * Record Name - Autonumber (EVN-{000})
+          * Allow Search
+* Record Types
+     * No additional record types are required.
+* Page Layouts
+     * One basic page layout is recommended
+* Custom Fields
 
 **List Emails**
 * Can be used to track recruitment, list emails + email templates (invitations)
