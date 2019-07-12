@@ -3,8 +3,19 @@ POSSIBLE MODEL:
 ![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/sfNativeWhiteboard.jpg?)
 
 **Campaign Event**
+* Record Type
+We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
+* Venue Address
+* Event Dates
+* Decription
+* Time
+* How many people can attend
+* Price of ticket
+* Sponsorship options
+* Venue Contact with email and phone
+* Directions
+* Tracking codes for shipped packages
 * Can be used for reporting
-
 **Campaign Members**
 
 * attendee, volunteer, sponsor, speaker - add a field or record type to differentiate 
