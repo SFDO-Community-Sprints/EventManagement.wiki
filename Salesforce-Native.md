@@ -8,6 +8,7 @@ This is a suggested place to start for simple event management. This is not an e
 Represents the Event itself
 * Record Type
      * We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
+     * When creating a new Event Campaign, you should select the Event Participant Campaign Member record type. See below.
 * Page Layout
      * We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
@@ -33,7 +34,10 @@ Represents the Event itself
 
 **Campaign Members**
 Represents the people participating in this event.
+* Record Type
+     * We recommend the use of a new record type called "Event Participant" to differentiate from other kinds of Campaign Members
 * Page Layout
+     * We recommend a custom Event Participant page layout to support additional fields specific to event participants
 * Standard Fields
      * Status - picklist - invited, registered (responded), attended (responded), no-show (responded), cancelled (responded)
      * Contact - attendee 
@@ -43,12 +47,19 @@ Represents the people participating in this event.
      * Event Payment - lookup to Opportunity
      * Registrant - formula field - shows Primary Contact from Opportunity so we can easily tell if someone else registered this individual - Event_Payment__r.npsp__Primary_Contact__c
 
+**Opportunity**
+Represents Payments related to the event such as registrations and sponsorships
+* Record Type
+     * We recommend the use of two new record types to differentiate from other kinds of Opportunities
+          * Registration
+          * Sponsorship
+* paid attendees, comp'ed attendees and / or sponsorships
+* Group registration = campaign attendees related to the same opportunity
+
 **List Emails**
 * Can be used to track recruitment, list emails + email templates (invitations)
 
-**Opportunity**
-* paid attendees, comp'ed attendees and / or sponsorships
-* Group registration = campaign attendees related to the same opportunity
+
 
 **Accounts**
 * vendors - separate, this solution is not ideal
