@@ -2,33 +2,41 @@ POSSIBLE MODEL:
 
 ![](https://github.com/SFDO-Sprint-2019-Detroit/EventManagement/blob/master/Documentation/Images/sfNativeWhiteboard.jpg?)
 
+This is a suggested place to start for simple event management. This is not an exhaustive event planning tool and is intended to be customized to meet the needs of each organization
+
 **Campaign Event**
 * Record Type
 We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
 * Page Layout
 We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
-Start Date/End Date - Day/s of your event
-
-* Venue Address
-* Event Dates
-* Description
-* Time
-* How many people can attend
-* Price of ticket
-* Sponsorship options
-* Venue Contact with email and phone
-* Directions
-* Yes/No to display on website
-* Event prospectus
-* Attendee goal
-* Money goals
+Event Date - Start Date/End Date
+Description - Public facing title (if using Event Management package)
+Budgeted Cost in Campaign - Budget for event
+Num Contact in Campaign - rollup of Campaign Members - number of people registered
+Expected Revenue - financial goal for the event
+* Custom Fields
+Venue - lookup to Account
+Venue Address - formula field - create sample formula
+Venue Information - large text field
+Venue Contact - lookup to Contact
+Contact Email - formula field - create sample formula
+Contact Phone - formula field - create sample formula
+Event Start Time - time field
+Event End Time - time field
+Max Attendees - number field
+"Yes/No On Website" - checkbox - need actual name of this field
+Attendees Remaining - formula field - create sample formula
+Expected Attendees - attendee goal for the event.
 
 *Nice to Haves
 Tracking codes for shipped packages
 
 
 **Campaign Members**
+
+*Custom Fields
+Ticket Price?
 
 * attendee, volunteer, sponsor, speaker - add a field or record type to differentiate 
 
