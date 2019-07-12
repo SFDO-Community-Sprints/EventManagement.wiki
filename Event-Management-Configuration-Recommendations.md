@@ -90,8 +90,18 @@ Represents organizations that are providing goods or services (usually paid) for
 * Record Types
      * No additional record types are required.
 * Page Layouts
-     * One basic page layout is recommended
+     * One basic page layout is recommended, we suggest the following related lists
+          * Files
+          * Notes
+          * Activities
 * Custom Fields
+     * Vendor - lookup to Account
+     * Event - lookup to Campaign
+     * Vendor Contact - lookup to Contact
+     * Type - picklist field - types of service vendor might be providing - catering, decor, entertainment, printing, marketing
+     * Vendor Details - long text field
+     * Amount Due - currency field
+     * Paid - checkbox
 
 **List Emails**
 * Can be used to track recruitment, list emails + email templates (invitations)
