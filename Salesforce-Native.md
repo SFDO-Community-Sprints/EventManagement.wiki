@@ -6,28 +6,28 @@ This is a suggested place to start for simple event management. This is not an e
 
 **Campaign Event**
 * Record Type
-We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
+     * We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
 * Page Layout
      * We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
-Start Date - Event Start Date
-End Date - Event End Date
-Description - Public facing title (if using Event Management unmanaged package)
-Budgeted Cost in Campaign - Budget for event 
-Num Contact in Campaign - number of campaign members related to the event 
-Expected Revenue - financial goal for the event
+     * Start Date - Event Start Date
+     * End Date - Event End Date
+     * Description - Public facing title (if using Event Management unmanaged package)
+     * Budgeted Cost in Campaign - Budget for event 
+     * Num Contact in Campaign - number of campaign members related to the event 
+     * Expected Revenue - financial goal for the event
 * Custom Fields
-Venue - lookup to Account
-Venue Address - formula field - Venue__r.BillingAddress
-Venue Information - large text field
-Venue Contact - lookup to Contact
-Contact Email - formula field - Venue_Contact__r.phone
-Contact Phone - formula field - Venue_Contact__r.email
-Event Start Time - time field
-Event End Time - time field
-Max Attendees - number field
-"Yes/No On Website" - checkbox - need actual name of this field
-Expected Attendees - attendee goal for the event.
+     * Venue - lookup to Account
+     * Venue Address - formula field - Venue__r.BillingAddress
+     * Venue Information - large text field
+     * Venue Contact - lookup to Contact
+     * Contact Email - formula field - Venue_Contact__r.phone
+     * Contact Phone - formula field - Venue_Contact__r.email
+     * Event Start Time - time field
+     * Event End Time - time field
+     * Max Attendees - number field
+     * "Yes/No On Website" - checkbox - need actual name of this field
+     * Expected Attendees - attendee goal for the event.
 
 *Nice to Haves
 Tracking codes for shipped packages
