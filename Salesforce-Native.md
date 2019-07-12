@@ -4,12 +4,14 @@ POSSIBLE MODEL:
 
 This is a suggested place to start for simple event management. This is not an exhaustive event planning tool and is intended to be customized to meet the needs of each organization
 
-**Campaign Event**
+**Campaign**
+Represents the Event itself
 * Record Type
      * We recommend the use of a new record type called "Event" to differentiate from other kinds of Campaigns
 * Page Layout
      * We recommend a custom Event page layout to support additional fields specific to events
 * Standard Fields
+     * Campaign Name - Internal name of event
      * Start Date - Event Start Date
      * End Date - Event End Date
      * Description - Public facing title (if using Event Management unmanaged package)
@@ -29,17 +31,19 @@ This is a suggested place to start for simple event management. This is not an e
      * "Yes/No On Website" - checkbox - need actual name of this field
      * Expected Attendees - attendee goal for the event.
 
-*Nice to Haves
-Tracking codes for shipped packages
-
-
 **Campaign Members**
+Represents the people participating in this event.
+* Page Layout
+* Standard Fields
+     * Status - picklist - invited, registered (responded), attended (responded), no-show (responded), cancelled (responded)
+     * Contact - attendee 
+* Custom Fields
+     * Participant Type - picklist - attendee, volunteer, speaker, vendor, sponsor
+     * Media Release - checkbox
+     * Event Payment - lookup to Opportunity
+     * Registrant - formula field - shows Primary Contact from Opportunity so we can easily tell if someone else registered this individual - Event_Payment__r.npsp__Primary_Contact__c
 
-*Custom Fields
-Ticket Price?
-
-* attendee, volunteer, sponsor, speaker - add a field or record type to differentiate 
-
+**List Emails**
 * Can be used to track recruitment, list emails + email templates (invitations)
 
 **Opportunity**
