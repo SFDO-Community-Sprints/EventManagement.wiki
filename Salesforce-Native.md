@@ -46,3 +46,4 @@ Still Need to Solve For:
 * Multi-Session events (assigning speakers, registrants?)
 * Auctions
 * Agenda - plus possible event App?
+* Shipping details & tracking
