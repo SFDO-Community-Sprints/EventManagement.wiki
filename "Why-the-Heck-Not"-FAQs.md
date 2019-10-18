@@ -1,0 +1,1 @@
+TBD - reasons why we abandoned certain areas of function or are not planning to deliver certain not-uncommonly-requested solutions.
